@@ -1,8 +1,10 @@
-# DM Mock Test Lab
+# UGC NET practice sites: Paper II (Disaster Management) and Paper I
 
-A free practice website for **UGC NET Disaster Management (Code 104), Paper II**: past questions
-with explanations, practice and timed test modes, topic-wise practice ranked by how often a topic
-is asked, one-page fact sheets per topic, and recent events (2023–2026).
+- **Paper II, Disaster Management (Code 104):** https://dpak-p.github.io/dm-mock-test/ — past questions with
+  explanations, practice and timed test modes, topic-wise practice ranked by how often a topic is asked,
+  one-page fact sheets per topic, and recent events (2023–2026).
+- **Paper I, Teaching & Research Aptitude:** https://dpak-p.github.io/dm-mock-test/paper1/ — 1,299 questions from
+  26 shifts (Dec 2024 and June 2025 cycles), sorted into the 10 syllabus units, with full papers and 50-question mocks.
 
 **🔒 The site is password protected.** The page and this repository contain only an encrypted copy
 (AES-256-GCM, key derived from the password with PBKDF2-SHA256). Ask the owner for the password.
@@ -15,7 +17,9 @@ is asked, one-page fact sheets per topic, and recent events (2023–2026).
   the University Grants Commission (UGC) or any government body.
 - **Past questions** are from UGC NET papers that NTA conducted and released publicly, reproduced only
   for study. All rights in them stay with NTA. Extra practice questions from the FLT 4 mock test are
-  credited to their author, AG Aspire ([t.me/ag_aspire](https://t.me/ag_aspire)).
+  credited to their author, AG Aspire ([t.me/ag_aspire](https://t.me/ag_aspire)). Paper I answers and
+  explanations are from *Teaching & Research Aptitude Solved Papers* by YCT Publications
+  ([yctbooks.com](https://www.yctbooks.com)); all rights stay with the publisher.
 - **Answers** for Dec 2024, June 2025 and Dec 2025 follow the NTA final keys. June 2026 answers are
   provisional, and the 2019 NTA paper and FLT 4 answers are unofficial. Explanations and notes may
   contain mistakes; the official key always wins.
@@ -31,5 +35,6 @@ is asked, one-page fact sheets per topic, and recent events (2023–2026).
   [IMD](https://mausam.imd.gov.in), [ISRO](https://www.isro.gov.in), [Forest Survey of India](https://fsi.nic.in)
 - Global: [UNDRR](https://www.undrr.org) (Sendai Framework), [UNFCCC](https://unfccc.int), [IPCC](https://www.ipcc.ch),
   [WMO](https://wmo.int), [WHO](https://www.who.int), [CDRI](https://www.cdri.world)
+- Paper I solved papers: YCT Publications, [yctbooks.com](https://www.yctbooks.com)
 - Textbook: IGNOU BPAG-171 *Disaster Management*, [eGyanKosh](https://egyankosh.ac.in)
 - Each recent event inside the site links to the news source used.
