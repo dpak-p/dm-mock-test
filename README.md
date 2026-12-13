@@ -3,6 +3,8 @@
 - **Paper II, Disaster Management (Code 104):** https://dpak-p.github.io/dm-mock-test/ — past questions with
   explanations, practice and timed test modes, topic-wise practice ranked by how often a topic is asked,
   one-page fact sheets per topic, and recent events (2023–2026).
+- **🎯 Full exam simulator:** https://dpak-p.github.io/dm-mock-test/exam/ — the real pattern in one sitting:
+  150 questions (Paper I Q1–50, then Paper II Q51–150), 3 hours, 300 marks, no negative marking.
 - **Paper I, Teaching & Research Aptitude:** https://dpak-p.github.io/dm-mock-test/paper1/ — 1,299 questions from
   26 shifts (Dec 2024 and June 2025 cycles), sorted into the 10 syllabus units, with full papers and 50-question mocks.
 
